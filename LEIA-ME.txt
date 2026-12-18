@@ -1,0 +1,12 @@
+Metronomo de estudio (PWA)
+
+Para instalar em outro celular, os arquivos precisam estar em um endereco https.
+Opcoes gratuitas: Netlify Drop (app.netlify.com/drop), GitHub Pages ou Cloudflare Pages.
+Basta enviar o conteudo desta pasta (index.html no topo).
+
+Depois, no celular:
+- Android (Chrome): menu de tres pontos > Instalar app.
+- iPhone (Safari): botao Compartilhar > Adicionar a Tela de Inicio.
+
+Depois da primeira abertura com internet, ele funciona offline.
+Ao alterar algum arquivo, troque o numero de CACHE em sw.js (metronomo-v1 para v2).
