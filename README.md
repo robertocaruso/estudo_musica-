@@ -14,7 +14,7 @@ Metrônomo web moderno e minimalista, com visual escuro de estúdio de áudio e 
 
 ## Como usar
 
-Abra o `metronomo.html` em qualquer navegador moderno e clique em **Iniciar**.
+Abra o `index.html` em qualquer navegador moderno e clique em **Iniciar**.
 
 ## Tecnologias
 
